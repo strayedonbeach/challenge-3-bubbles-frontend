@@ -1,0 +1,119 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+
+    background: radial-gradient(
+        ellipse at center,
+        #0b3970 0%,
+        #09234d 40%,
+        #0a102f 75%,
+        #0b0620 100%
+    );
+
+    color: black;
+}
+
+.bubble-container {
+    position: relative;
+    width: 50%;
+    min-height: 200vh;
+    margin: 0 auto;
+    padding: 10px 20px;
+    border: 1px solid #800000;
+}
+
+.bubble {
+    width: 200px;
+    padding: 20px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+}
+
+.bubble h2 {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: normal;
+}
+
+.fixed-left {
+    position: fixed;
+    top: 30px;
+    left: 27px;
+    z-index: 10;
+}
+
+.counter-bubble {
+    position: relative;
+    margin: 0 auto 20px;
+}
+
+.counter {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+
+    width: 24px;
+    height: 24px;
+
+    background-color: red;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 16px;
+}
+
+.bottom-right {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.sticky-left {
+    position: sticky;
+    top: 17px;
+    margin-left: calc(30% - 70px);
+    margin-bottom: 20px;
+    z-index: 5;
+}
+
+.leaning-right {
+    position: relative;
+    left: 50%;
+}
+
+@media (max-width: 700px) {
+    .bubble-container {
+        width: 90%;
+    }
+
+    .bubble {
+        width: 150px;
+        padding: 15px;
+    }
+
+    .bubble h2 {
+        font-size: 18px;
+    }
+
+    .fixed-left {
+        top: 10px;
+        left: 10px;
+    }
+
+    .sticky-left {
+        margin-left: 0;
+    }
+
+    .leaning-right {
+        left: calc(100% - 150px);
+    }
+}
